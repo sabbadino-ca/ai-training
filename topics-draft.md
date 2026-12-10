@@ -2,6 +2,7 @@
 
     - a bottom up approach to let you "guardare sotto il cofano"
     - what falls under the model (API side= and what falls under the harness 
+    - not a duplication of calide code academy courses 
 
 ## Json over HTTP
 
