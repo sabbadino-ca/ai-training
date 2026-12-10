@@ -71,10 +71,28 @@
     - skill lazy loading 
     - skill gotcha
 
-### multi agent / sub agents when yes when not
+### multi agent and sub agents when yes when not
 
-    - the 3 rules 
+Why tempting: start with fresh context. Do not "pollute" a single main conversation context.
+Multi agent patterns:
 
-### branch and rewind
+    - routers 
+    - orchestrator 
+    - handoff 
+    - etc.. 
 
-### deep dive: analyze a cloud code session
+All guidelines say "start with one agent" and then evaluate the split.
+Evaluate means : measure before and after a new agent is introduced.
+
+Do not split by functionality or tasks (as you do in classic programming), but SPLIT BY CONTEXT.
+
+Example: an agent for coding test and agent for tests -> do not split : same context
+
+the 3 rules : sub agents are a likely good idea when
+
+    - ratio brief di input e contesto totale agente è basso
+    - ratio risposta di output e contesto totale agente è basso
+    - ratio del subagente non era già presente nel contesto del chiamante.
+       
+
+### analyze and measure a cloud code session
