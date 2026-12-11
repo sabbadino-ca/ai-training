@@ -36,6 +36,12 @@
 
     - how it works 
     - parallel 
+    - tips how write good functiosn 
+        - description
+        - prefer general flexible tools (similitudine meglio accesso a db con sql che una lista di api endpoints)
+        - give instructions about tools only if necessary: try to improve description first (if you can) 
+        - check what is returned; return only what really needed by hte model
+
 
 ### MCP
 
