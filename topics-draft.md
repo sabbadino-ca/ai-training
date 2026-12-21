@@ -72,12 +72,31 @@
 
 ## Harness concepts and usage guidelines
 
+### Loop 
+
+you know by now 
+
 ### instructions and rules
+
+### Output style 
 
 ### commands skills
 
     - skill lazy loading 
     - skill gotcha
+
+## Advices
+
+### About Writing instructions
+
+Don't ask AI to write its own instructions: you can ask why it failed, what it would suggest BUT never let it go autonomously, never accept blindly -> it tends to be over verbose and over-fit and mention context specific un relevant details
+
+### Requests for Suggestions and Reviews
+
+- Non chiedere all'oste se il vino è buono
+- If reviews don't converge, restart from scratch
+- Don't imply a response (e.g. "find the bugs")
+- Consider asking the main chat to spawn 3 reviewers and then have main thread to "make a recap" (e.g. "what was mentioned/identified/etc.. by both 3 agents? and what by 2 only?")
 
 ### multi agent and sub agents when yes when not
 
@@ -103,4 +122,10 @@ the 3 rules : sub agents are a likely good idea when
     - ratio del subagente non era già presente nel contesto del chiamante.
        
 
-### analyze and measure a cloud code session
+### Analyze and measure a claude code session
+
+- /context command 
+- a script on session files
+  
+
+ 
