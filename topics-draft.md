@@ -89,7 +89,8 @@ you know by now
 
 ### About Writing instructions
 
-Don't ask AI to write its own instructions: you can ask why it failed, what it would suggest BUT never let it go autonomously, never accept blindly -> it tends to be over verbose and over-fit and mention context specific un relevant details
+Don't ask AI to write its own instructions (not blindly at least): you can ask why an agent did not behave as "you" expected, ask what it would suggest BUT never let it go autonomously, never accept blindly -> it tends to be over verbose and over-fit and mention context specific un-relevant details.
+When asking AI to help you improve instructions, specify to consider delete and edit, or it will most times suggest to ADD.
 
 ### Requests for Suggestions and Reviews
 
