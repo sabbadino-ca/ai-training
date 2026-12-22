@@ -94,9 +94,8 @@ When asking AI to help you improve instructions, specify to consider delete and 
 
 ### Requests for Suggestions and Reviews
 
-- Non chiedere all'oste se il vino è buono
+- Non chiedere all'oste se il vino è buono / Don't imply a response (e.g. "find the bugs") -> **Sycophancy**
 - If reviews don't converge, restart from scratch
-- Don't imply a response (e.g. "find the bugs")
 - Consider asking the main chat to spawn 3 reviewers and then have main thread to "make a recap" (e.g. "what was mentioned/identified/etc.. by both 3 agents? and what by 2 only?")
 
 ### multi agent and sub agents when yes when not
